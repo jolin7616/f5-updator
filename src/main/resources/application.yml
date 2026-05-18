@@ -1,0 +1,16 @@
+f5:
+  host: 192.168.15.123        # F5 管理介面 IP
+  username: york              # 登入帳號
+  password: 1qaz@WSX3edc      # 登入密碼
+  partition: Common            # Partition（預設 Common）
+  verify-ssl: false            # F5 管理介面為自簽憑證，通常設 false
+  token-timeout: 1200          # Token 有效秒數（F5 預設 1200）
+
+cert:
+  name: york_test            # 憑證在 F5 的名稱（自訂）
+  crt-file: ./certs/server.crt # 本機憑證檔路徑
+  key-file: ./certs/server.key # 本機私鑰檔路徑
+  chain-file:                  # 中繼憑證路徑（選填，沒有留空）
+
+ssl-profile:
+  name: york_ssl_client_profile              # 要更新的 Client SSL Profile 名稱
